@@ -9,3 +9,7 @@ Como hacerlo
 
  Beneficios
   Alarga y estira toda la espalda, fortalece brazos y piernas, y estimula la circulación sanguínea hacia la cabeza.
+
+  Recomendaciones
+
+  No fuerces los talones para que lleguen al piso si sientes tensión; puedes mantener las rodillas ligeramente flexionadas.
