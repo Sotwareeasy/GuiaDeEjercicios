@@ -7,3 +7,6 @@ Beneficios PrincipalesDesarrollo muscular: Fortalecen intensamente cuádriceps, 
 
 Instrucciones
 Cómo se usan correctamentePosición inicial: Separa los pies a la altura de los hombros, manteniendo la punta de los pies ligeramente hacia afuera y la espalda recta.Descenso: Lleva los glúteos hacia atrás y hacia abajo, como si fueras a sentarte en una silla. Asegúrate de que tus rodillas no sobrepasen la punta de los pies y mantén los talones pegados al suelo.Ascenso: Empuja con fuerza a través de los pies para regresar a la posición inicial, contrayendo los glúteos al final del movimiento.
+
+Consejos
+Para adaptar el ejercicio a tu nivel, existen múltiples variaciones como las sentadillas con salto, con peso añadido (mancuernas o barra), o contra la pared para principiantes
