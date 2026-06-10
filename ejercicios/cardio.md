@@ -8,3 +8,6 @@ Beneficios
 
  Instrucciones
  Los especialistas recomiendan realizar al menos 150 minutos semanales de actividad física de intensidad moderada
+
+ Como hacerlo
+ Intenta acumular entre 5.000 y 10.000 pasos diarios
