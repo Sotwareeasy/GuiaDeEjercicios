@@ -3,3 +3,7 @@ Patada de Crol con Tabla (Kickboard)
 Descripcion
 
 Colócate boca abajo, sujeta una tabla de natación con los brazos extendidos al frente y realiza una patada constante desde la cadera (no desde las rodillas)
+
+Como hacerlo
+
+Mantén la cara sumergida (o la vista al frente si eres principiante), los dedos de los pies en punta y realiza un movimiento de "látigo" rápido y constante
